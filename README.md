@@ -13,6 +13,6 @@ I’m a computer science student at James Madison University interested in effic
 ## Contributions
 
 - **[JACART](https://github.com/JACart2)** — Contributed ROS 2 navigation and anomaly detection to JMU’s autonomous golf cart capstone. I’m developing an offline tool for replaying runs and evaluating anomalies.
-- **ScopeBase** — Contributed memory optimizations for the app’s local AI integration.
+- **[ScopeBase](https://getscopebase.com/engines/)** — Contributed memory optimizations for the app’s local AI integration.
 
 [LinkedIn](https://www.linkedin.com/in/hunterfauntleroy/)
