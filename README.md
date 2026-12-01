@@ -6,7 +6,9 @@ I’m a computer science student at James Madison University interested in effic
 
 - [ctx-agent](https://github.com/UltDstroyer/local-ai-agent) — A local-first coding agent for NixOS that keeps project context between sessions and lets owners approve the scope of coding jobs.
 - [Ternary Recurrent LM](https://github.com/UltDstroyer/ternary-recurrent-lm) — An experimental byte-level language model that reuses a compact ternary transformer core and tests when it can stop computing once predictions stabilize.
-- [Context Switcher](https://github.com/UltDstroyer/context_switcher) — A Linux tool that checkpoints desktop and application state when you switch between work contexts.
+- [ctx-switcher](https://github.com/UltDstroyer/ctx-switcher) — A Linux tool that checkpoints desktop and application state when you switch between work contexts.
+
+[ctx](https://github.com/UltDstroyer/ctx) brings ctx-switcher, ctx-agent, and ctx-voice together in one checkout.
 
 ## Contributions
 
