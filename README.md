@@ -13,6 +13,8 @@ I’m a computer science student at James Madison University interested in effic
 ## Contributions
 
 - **[JACART](https://github.com/JACart2)** — Contributed ROS 2 navigation and anomaly detection to JMU’s autonomous golf cart capstone. I’m developing an offline tool for replaying runs and evaluating anomalies.
+  - [Waypoint recording (#149)](https://github.com/JACart2/ai-navigation/pull/149) — Recorded the cart’s driven path as a GML route and tested it in RViz and on the physical cart.
+  - [Navigation and anomaly telemetry (#167)](https://github.com/JACart2/ai-navigation/pull/167) — Contributed motor speed and steering telemetry and navigation anomaly messages to the MOLA integration.
 - **[ScopeBase](https://getscopebase.com/engines/)** — Contributed memory optimizations for the app’s local AI integration.
 
 [LinkedIn](https://www.linkedin.com/in/hunterfauntleroy/)
