@@ -1,16 +1,16 @@
-## Hi there 👋
+# Lena Fauntleroy
 
-<!--
-**UltDstroyer/UltDstroyer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a computer science student at James Madison University interested in efficient machine learning, local AI, and robotics.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [ctx-agent](https://github.com/UltDstroyer/local-ai-agent) — A local-first coding agent for NixOS that keeps project context between sessions and lets owners approve the scope of coding jobs.
+- [Ternary Recurrent LM](https://github.com/UltDstroyer/ternary-recurrent-lm) — An experimental byte-level language model that reuses a compact ternary transformer core and tests when it can stop computing once predictions stabilize.
+- [Context Switcher](https://github.com/UltDstroyer/context_switcher) — A Linux tool that checkpoints desktop and application state when you switch between work contexts.
+
+## Contributions
+
+- **JACART** — Contributed ROS 2 navigation and anomaly detection to JMU’s autonomous golf cart capstone. I’m developing an offline tool for replaying runs and evaluating anomalies.
+- **ScopeBase** — Contributed memory optimizations for the app’s local AI integration.
+
+[LinkedIn](https://www.linkedin.com/in/hunterfauntleroy/)
