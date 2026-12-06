@@ -2,6 +2,8 @@
 
 I’m a computer science student at James Madison University interested in efficient machine learning, local AI, and robotics.
 
+[Portfolio](https://hunterfauntleroy.com/) · [LinkedIn](https://www.linkedin.com/in/hunterfauntleroy/)
+
 ## Projects
 
 - [Solus](https://github.com/UltDstroyer/solus/tree/feat/clean-slate): An offline Obsidian companion that links related notes, recalls project decisions, and produces summaries with source references. [Setup guide](https://github.com/UltDstroyer/solus/tree/feat/clean-slate#start-here) · [Architecture](https://github.com/UltDstroyer/solus#clean-slate-rebuild)
@@ -17,5 +19,3 @@ I’m a computer science student at James Madison University interested in effic
   - [Waypoint recording (#149)](https://github.com/JACart2/ai-navigation/pull/149) — Recorded the cart’s driven path as a GML route and tested it in RViz and on the physical cart.
   - [Navigation and anomaly telemetry (#167)](https://github.com/JACart2/ai-navigation/pull/167) — Contributed motor speed and steering telemetry and navigation anomaly messages to the MOLA integration.
 - **[ScopeBase](https://getscopebase.com/engines/)** — Contributed memory optimizations for the app’s local AI integration.
-
-[LinkedIn](https://www.linkedin.com/in/hunterfauntleroy/)
